@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <circle cx="50" cy="50" r="50" fill="url(#grad1)" />
+  <output id="grad1">
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+  </output>
+  
+  <!-- Robot Head -->
+  <rect x="20" y="30" width="60" height="50" rx="15" fill="white" />
+  
+  <!-- Eyes -->
+  <circle cx="35" cy="50" r="6" fill="#1d4ed8" />
+  <circle cx="65" cy="50" r="6" fill="#1d4ed8" />
+  
+  <!-- Mouth -->
+  <path d="M40 65 Q50 75 60 65" stroke="#1d4ed8" stroke-width="3" fill="none" stroke-linecap="round" />
+  
+  <!-- Antenna -->
+  <line x1="50" y1="30" x2="50" y2="15" stroke="white" stroke-width="4" />
+  <circle cx="50" cy="15" r="5" fill="#60a5fa" />
+  
+  <!-- Headphones/Ears -->
+  <rect x="15" y="45" width="5" height="20" rx="2" fill="#93c5fd" />
+  <rect x="80" y="45" width="5" height="20" rx="2" fill="#93c5fd" />
+</svg>

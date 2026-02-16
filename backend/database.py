@@ -1,14 +1,18 @@
 from sqlalchemy import create_engine
+print("DB: Imported create_engine")
 from sqlalchemy.orm import sessionmaker, declarative_base
+print("DB: Imported sessionmaker")
 import os
 from dotenv import load_dotenv
+print("DB: Imported dotenv")
 
 load_dotenv()
+print("DB: Loaded dotenv")
 
 # Use SQLite for development if PostgreSQL is not available
 SQLALCHEMY_DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "sqlite:///./sql_app_v5.db"
+    "sqlite:///./sql_app_final.db"
 )
 
 # engine parameters vary slightly for SQLite vs PostgreSQL

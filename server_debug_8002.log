@@ -1,0 +1,123 @@
+DB: Imported create_engine
+DB: Imported sessionmaker
+DB: Imported dotenv
+DB: Loaded dotenv
+INFO:     Started server process [13132]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8002 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59443 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56688 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63923 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61194 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61194 - "OPTIONS /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51286 - "OPTIONS /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61194 - "OPTIONS /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51286 - "OPTIONS /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61194 - "OPTIONS /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51286 - "OPTIONS /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53032 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51286 - "GET /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61194 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53032 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59869 - "GET /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51286 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50118 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50118 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52115 - "OPTIONS /auth/update-profile-picture HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52115 - "POST /auth/update-profile-picture HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59865 - "GET /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52115 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59865 - "GET /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52115 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59632 - "OPTIONS /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59632 - "POST /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59632 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59632 - "GET /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52604 - "POST /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52604 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52604 - "GET /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64431 - "POST /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61662 - "GET /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64431 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57135 - "POST /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57135 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57135 - "GET /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60329 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60329 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59965 - "OPTIONS /budgets/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59965 - "OPTIONS /budgets/ai-suggestions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59965 - "OPTIONS /budgets/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61646 - "OPTIONS /budgets/ai-suggestions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59965 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61646 - "GET /budgets/ HTTP/1.1" 200 OK
+C:\ALL PROJECTS\ASHAPROJECT\backend\routers\budgets.py:61: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  expenses['month'] = pd.to_datetime(expenses['date']).dt.to_period('M')
+INFO:     127.0.0.1:59965 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62966 - "GET /budgets/ai-suggestions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53227 - "GET /budgets/ HTTP/1.1" 200 OK
+C:\ALL PROJECTS\ASHAPROJECT\backend\routers\budgets.py:61: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  expenses['month'] = pd.to_datetime(expenses['date']).dt.to_period('M')
+INFO:     127.0.0.1:62966 - "GET /budgets/ai-suggestions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62966 - "OPTIONS /budgets/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53227 - "POST /budgets/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59965 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53227 - "GET /budgets/ HTTP/1.1" 200 OK
+C:\ALL PROJECTS\ASHAPROJECT\backend\routers\budgets.py:61: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  expenses['month'] = pd.to_datetime(expenses['date']).dt.to_period('M')
+INFO:     127.0.0.1:62966 - "GET /budgets/ai-suggestions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62966 - "POST /budgets/ HTTP/1.1" 200 OK
+C:\ALL PROJECTS\ASHAPROJECT\backend\routers\budgets.py:61: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  expenses['month'] = pd.to_datetime(expenses['date']).dt.to_period('M')
+INFO:     127.0.0.1:59965 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62966 - "GET /budgets/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53227 - "GET /budgets/ai-suggestions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53227 - "POST /budgets/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59965 - "GET /transactions/ HTTP/1.1" 200 OK
+C:\ALL PROJECTS\ASHAPROJECT\backend\routers\budgets.py:61: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  expenses['month'] = pd.to_datetime(expenses['date']).dt.to_period('M')
+INFO:     127.0.0.1:53227 - "GET /budgets/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62966 - "GET /budgets/ai-suggestions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62966 - "POST /budgets/ HTTP/1.1" 200 OK
+C:\ALL PROJECTS\ASHAPROJECT\backend\routers\budgets.py:61: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  expenses['month'] = pd.to_datetime(expenses['date']).dt.to_period('M')
+INFO:     127.0.0.1:62966 - "GET /budgets/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59965 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53227 - "GET /budgets/ai-suggestions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64610 - "OPTIONS /goals/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63656 - "OPTIONS /goals/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64791 - "GET /goals/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64791 - "GET /goals/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64791 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64791 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63363 - "GET /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59443 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63363 - "GET /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59443 - "GET /transactions/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54795 - "GET /analytics/financial-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54795 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59905 - "GET /transactions/ HTTP/1.1" 200 OK

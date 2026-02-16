@@ -1,0 +1,12 @@
+
+> frontend@0.1.0 dev
+> next dev -p 3010
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3010
+- Network:       http://192.168.56.1:3010
+
+Γ£ô Starting...
+Γ¿» Unable to acquire lock at C:\ALL PROJECTS\ASHAPROJECT\frontend\.next\dev\lock, is another instance of next dev running?
+  Suggestion: If you intended to restart next dev, terminate the other process, and then try again.
+[?25h
